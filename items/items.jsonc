@@ -1,0 +1,281 @@
+[
+  // Item codes match scripts/autotracking.lua ITEM_MAPPING.
+  // Display names can be clearer than AP's spoiler-light names.
+  // Docs: https://github.com/black-sliver/PopTracker/blob/master/doc/PACKS.md#items
+  // Off / zero consumables use images/items/disabled/* (lower alpha, no grey filter).
+
+  // --- Burdens ---
+  {
+    "name": "Void Memory (Burden 1)",
+    "type": "toggle",
+    "img": "images/items/void_memory.png",
+    "disabled_img": "images/items/disabled/void_memory.png",
+    "disabled_img_mods": "none",
+    "codes": "void_memory"
+  },
+  {
+    "name": "Void Wings (Burden 2)",
+    "type": "toggle",
+    "img": "images/items/void_wings.png",
+    "disabled_img": "images/items/disabled/void_wings.png",
+    "disabled_img_mods": "none",
+    "codes": "void_wings"
+  },
+  {
+    "name": "Void Sword (Burden 3)",
+    "type": "toggle",
+    "img": "images/items/void_sword.png",
+    "disabled_img": "images/items/disabled/void_sword.png",
+    "disabled_img_mods": "none",
+    "codes": "void_sword"
+  },
+
+  // --- Key progression ---
+  {
+    "name": "Endless Void Rod (The Key)",
+    "type": "toggle",
+    "img": "images/items/endless_void_rod.png",
+    "disabled_img": "images/items/disabled/endless_void_rod.png",
+    "disabled_img_mods": "none",
+    "codes": "endless_void_rod"
+  },
+  {
+    "name": "Interface / Cheats",
+    "type": "toggle",
+    "img": "images/items/interface.png",
+    "disabled_img": "images/items/disabled/interface.png",
+    "disabled_img_mods": "none",
+    "codes": "interface"
+  },
+  {
+    "name": "Void Fruit",
+    "type": "toggle",
+    "img": "images/items/void_fruit.png",
+    "disabled_img": "images/items/disabled/void_fruit.png",
+    "disabled_img_mods": "none",
+    "codes": "void_fruit"
+  },
+
+  // --- Seals ---
+  {
+    "name": "Seal of Lust",
+    "type": "toggle",
+    "img": "images/items/lust_seal.png",
+    "disabled_img": "images/items/disabled/lust_seal.png",
+    "disabled_img_mods": "none",
+    "codes": "lust_seal"
+  },
+  {
+    "name": "Seal of Greed",
+    "type": "toggle",
+    "img": "images/items/greed_seal.png",
+    "disabled_img": "images/items/disabled/greed_seal.png",
+    "disabled_img_mods": "none",
+    "codes": "greed_seal"
+  },
+  {
+    "name": "Seal of Sloth",
+    "type": "toggle",
+    "img": "images/items/sloth_seal.png",
+    "disabled_img": "images/items/disabled/sloth_seal.png",
+    "disabled_img_mods": "none",
+    "codes": "sloth_seal"
+  },
+
+  // --- Brands (Signs) ---
+  {
+    "name": "Brand of Add (Sign of the Void)",
+    "type": "toggle",
+    "img": "images/items/brand_add.png",
+    "disabled_img": "images/items/disabled/brand_add.png",
+    "disabled_img_mods": "none",
+    "codes": "brand_add"
+  },
+  {
+    "name": "Brand of Eus (Sign of Lust)",
+    "type": "toggle",
+    "img": "images/items/brand_eus.png",
+    "disabled_img": "images/items/disabled/brand_eus.png",
+    "disabled_img_mods": "none",
+    "codes": "brand_eus"
+  },
+  {
+    "name": "Brand of Bee (Sign of Gluttony)",
+    "type": "toggle",
+    "img": "images/items/brand_bee.png",
+    "disabled_img": "images/items/disabled/brand_bee.png",
+    "disabled_img_mods": "none",
+    "codes": "brand_bee"
+  },
+  {
+    "name": "Brand of Mon (Sign of Greed)",
+    "type": "toggle",
+    "img": "images/items/brand_mon.png",
+    "disabled_img": "images/items/disabled/brand_mon.png",
+    "disabled_img_mods": "none",
+    "codes": "brand_mon"
+  },
+  {
+    "name": "Brand of Tan (Sign of Wrath)",
+    "type": "toggle",
+    "img": "images/items/brand_tan.png",
+    "disabled_img": "images/items/disabled/brand_tan.png",
+    "disabled_img_mods": "none",
+    "codes": "brand_tan"
+  },
+  {
+    "name": "Brand of Gor (Sign of Sloth)",
+    "type": "toggle",
+    "img": "images/items/brand_gor.png",
+    "disabled_img": "images/items/disabled/brand_gor.png",
+    "disabled_img_mods": "none",
+    "codes": "brand_gor"
+  },
+  {
+    "name": "Brand of Lev (Sign of Envy)",
+    "type": "toggle",
+    "img": "images/items/brand_lev.png",
+    "disabled_img": "images/items/disabled/brand_lev.png",
+    "disabled_img_mods": "none",
+    "codes": "brand_lev"
+  },
+  {
+    "name": "Brand of Cif (Sign of Pride)",
+    "type": "toggle",
+    "img": "images/items/brand_cif.png",
+    "disabled_img": "images/items/disabled/brand_cif.png",
+    "disabled_img_mods": "none",
+    "codes": "brand_cif"
+  },
+  {
+    "name": "Brand of Dis (Sign of Mystery)",
+    "type": "toggle",
+    "img": "images/items/brand_dis.png",
+    "disabled_img": "images/items/disabled/brand_dis.png",
+    "disabled_img_mods": "none",
+    "codes": "brand_dis"
+  },
+
+  // --- Idols (idolsanity) ---
+  {
+    "name": "Idol of Lust",
+    "type": "toggle",
+    "img": "images/items/idol_lust.png",
+    "disabled_img": "images/items/disabled/idol_lust.png",
+    "disabled_img_mods": "none",
+    "codes": "idol_lust"
+  },
+  {
+    "name": "Idol of Gluttony",
+    "type": "toggle",
+    "img": "images/items/idol_gluttony.png",
+    "disabled_img": "images/items/disabled/idol_gluttony.png",
+    "disabled_img_mods": "none",
+    "codes": "idol_gluttony"
+  },
+  {
+    "name": "Idol of Wrath",
+    "type": "toggle",
+    "img": "images/items/idol_wrath.png",
+    "disabled_img": "images/items/disabled/idol_wrath.png",
+    "disabled_img_mods": "none",
+    "codes": "idol_wrath"
+  },
+
+  // --- Shortcuts (shortcutsanity) ---
+  {
+    "name": "Shortcut 1 (B007 → B023)",
+    "type": "toggle",
+    "img": "images/items/shortcut1.png",
+    "disabled_img": "images/items/disabled/shortcut1.png",
+    "disabled_img_mods": "none",
+    "codes": "shortcut1"
+  },
+  {
+    "name": "Shortcut 2 (B037 → B053)",
+    "type": "toggle",
+    "img": "images/items/shortcut2.png",
+    "disabled_img": "images/items/disabled/shortcut2.png",
+    "disabled_img_mods": "none",
+    "codes": "shortcut2"
+  },
+  {
+    "name": "Shortcut 3 (B083 → B109)",
+    "type": "toggle",
+    "img": "images/items/shortcut3.png",
+    "disabled_img": "images/items/disabled/shortcut3.png",
+    "disabled_img_mods": "none",
+    "codes": "shortcut3"
+  },
+  {
+    "name": "Shortcut 4 (B131 → B167)",
+    "type": "toggle",
+    "img": "images/items/shortcut4.png",
+    "disabled_img": "images/items/disabled/shortcut4.png",
+    "disabled_img_mods": "none",
+    "codes": "shortcut4"
+  },
+  {
+    "name": "Shortcut 5 (B163 → B197)",
+    "type": "toggle",
+    "img": "images/items/shortcut5.png",
+    "disabled_img": "images/items/disabled/shortcut5.png",
+    "disabled_img_mods": "none",
+    "codes": "shortcut5"
+  },
+
+  // --- Consumables ---
+  {
+    "name": "Locust Idol",
+    "type": "consumable",
+    "img": "images/items/locust.png",
+    "disabled_img": "images/items/disabled/locust.png",
+    "disabled_img_mods": "none",
+    "codes": "locust",
+    "max_quantity": 99,
+    "increment": 1,
+    "decrement": 1,
+    "initial_quantity": 0,
+    "overlay_background": "#000000",
+    "overlay_font_size": 13
+  },
+  {
+    "name": "Max Locust Up",
+    "type": "consumable",
+    "img": "images/items/locust_max.png",
+    "disabled_img": "images/items/disabled/locust_max.png",
+    "disabled_img_mods": "none",
+    "codes": "locust_max",
+    "max_quantity": 99,
+    "increment": 3,
+    "decrement": 3,
+    "initial_quantity": 0,
+    "overlay_background": "#000000",
+    "overlay_font_size": 13
+  },
+  {
+    "name": "Greed Coin",
+    "type": "consumable",
+    "img": "images/items/greed_coin.png",
+    "disabled_img": "images/items/disabled/greed_coin.png",
+    "disabled_img_mods": "none",
+    "codes": "greed_coin",
+    "max_quantity": 99,
+    "increment": 1,
+    "decrement": 1,
+    "initial_quantity": 0,
+    "overlay_background": "#000000",
+    "overlay_font_size": 13
+  },
+
+  // --- Tracker helpers (Lua-synced) ---
+  {
+    "name": "GO Mode",
+    "type": "toggle",
+    "img": "images/items/go_mode.png",
+    "disabled_img": "images/items/disabled/go_mode.png",
+    "disabled_img_mods": "none",
+    "codes": "go_mode",
+    "initial_active_state": false
+  }
+]

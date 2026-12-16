@@ -1,0 +1,34 @@
+-- Auto-generated from AP datapackage (archipelago.gg:65352 / Void Stranger)
+ITEM_MAPPING = {
+  [12345000] = { {"void_memory", "toggle"} }, -- Burden 1
+  [12345001] = { {"void_wings", "toggle"} }, -- Burden 2
+  [12345002] = { {"void_sword", "toggle"} }, -- Burden 3
+  [12345003] = { {"endless_void_rod", "toggle"} }, -- The Key
+  [12345004] = { {"interface", "toggle"} }, -- Unlock Cheats
+  [12345005] = { {"brand_add", "toggle"} }, -- Sign of the Void
+  [12345006] = { {"brand_eus", "toggle"} }, -- Sign of Lust
+  [12345007] = { {"brand_bee", "toggle"} }, -- Sign of Gluttony
+  [12345008] = { {"brand_mon", "toggle"} }, -- Sign of Greed
+  [12345009] = { {"brand_tan", "toggle"} }, -- Sign of Wrath
+  [12345010] = { {"brand_gor", "toggle"} }, -- Sign of Sloth
+  [12345011] = { {"brand_lev", "toggle"} }, -- Sign of Envy
+  [12345012] = { {"brand_cif", "toggle"} }, -- Sign of Pride
+  [12345013] = { {"brand_dis", "toggle"} }, -- Sign of Mystery
+  [12345014] = { {"idol_lust", "toggle"} }, -- Idol of Lust
+  [12345015] = { {"idol_gluttony", "toggle"} }, -- Idol of Gluttony
+  [12345016] = { {"idol_wrath", "toggle"} }, -- Idol of Wrath
+  [12345020] = { {"shortcut1", "toggle"} }, -- Shop Item 1
+  [12345021] = { {"shortcut2", "toggle"} }, -- Shop Item 2
+  [12345022] = { {"shortcut3", "toggle"} }, -- Shop Item 3
+  [12345023] = { {"shortcut4", "toggle"} }, -- Shop Item 4
+  [12345024] = { {"shortcut5", "toggle"} }, -- Shop Item 5
+  [12345025] = { {"locust", "consumable"} }, -- Bonus Locust Idol
+  [12345026] = { {"locust_max", "consumable"} }, -- Max Locust Up
+  [12345027] = { {"lust_seal", "toggle"} }, -- Seal of Lust
+  [12345028] = { {"sloth_seal", "toggle"} }, -- Seal of Sloth
+  [12345029] = { {"greed_seal", "toggle"} }, -- Seal of Greed
+  [12345030] = { {"greed_coin", "consumable"} }, -- Greed Coin
+  [12345031] = { {"void_fruit", "toggle"} }, -- Void Fruit
+}
+-- x = 12 + col * 684
+-- y = 12 + row * 490

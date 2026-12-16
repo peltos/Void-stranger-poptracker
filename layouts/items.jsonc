@@ -1,0 +1,46 @@
+{
+  "shared_ver_item_grid": {
+    "type": "array",
+    "orientation": "vertical",
+    "margin": "0,0",
+    "content": [
+      {
+        "type": "itemgrid",
+        "item_margin": "4,4",
+        "item_size": "48,48",
+        "h_alignment": "left",
+        "rows": [
+          ["brand_add", "brand_eus", "brand_bee", "brand_mon"],
+          ["brand_tan","brand_gor", "brand_lev", "brand_cif", "brand_dis"],
+          ["idol_lust", "idol_gluttony","idol_wrath", "lust_seal", "greed_seal", "sloth_seal"],
+          ["void_memory", "void_wings", "void_sword", "endless_void_rod", "interface", "void_fruit"],
+          ["shortcut1", "shortcut2", "shortcut3", "shortcut4", "shortcut5"],
+          ["locust", "locust_max", "greed_coin"],
+          ["go_mode"]
+        ]
+      }
+    ]
+  },
+  "shared_hor_item_grid": {
+    "type": "array",
+    "orientation": "vertical",
+    "margin": "0,0",
+    "content": [
+      {
+        "type": "itemgrid",
+        "item_margin": "4,4",
+        "item_size": "48,48",
+        "h_alignment": "left",
+        "rows": [
+          ["brand_add", "brand_eus", "brand_bee", "brand_mon", "brand_tan","brand_gor", "brand_lev", "brand_cif", "brand_dis"],
+          ["","idol_lust", "idol_gluttony", "", "idol_wrath", ""],
+          ["","lust_seal", "", "greed_seal", "", "sloth_seal", ""],
+          ["void_memory", "void_wings", "void_sword", "endless_void_rod", "interface", "void_fruit"],
+          ["shortcut1", "shortcut2", "shortcut3", "shortcut4", "shortcut5"],
+          ["locust", "locust_max", "greed_coin"],
+          ["go_mode"]
+        ]
+      }
+    ]
+  }
+}

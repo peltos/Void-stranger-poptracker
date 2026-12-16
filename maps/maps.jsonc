@@ -1,0 +1,64 @@
+[
+  // Map images live in images/maps/ (room grids).
+  // Docs: https://github.com/black-sliver/PopTracker/blob/master/doc/PACKS.md#maps
+  {
+    "name": "b000_b028",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/B000 - B028.png"
+  },
+  {
+    "name": "b029_b056",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/B029 - B056.png"
+  },
+  {
+    "name": "b057_b084",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/B057 - B084.png"
+  },
+  {
+    "name": "b085_b112",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/B085 - B112.png"
+  },
+  {
+    "name": "b113_b140",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/B113 - B140.png"
+  },
+  {
+    "name": "b141_b168",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/B141 - B168.png"
+  },
+  {
+    "name": "b169_b196",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/B169 - B196.png"
+  },
+  {
+    "name": "b197_b224",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/B197 - B224.png"
+  },
+  {
+    "name": "b225_b255",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/B225 - B255.png"
+  },
+  {
+    "name": "dis",
+    "location_size": 48,
+    "location_border_thickness": 4,
+    "img": "images/maps/DIS.png"
+  }
+]

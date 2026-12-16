@@ -1,0 +1,1602 @@
+// AP seed locations with map pins at the top-left of each check room.
+// Coords from the labeled room-grid layout (5-wide, special row after gap).
+// Optional [brand_*] on domains / shortcuts / bosses: green when sign tracked, yellow if not.
+// Murals use the previous domain's sign. Add / shop 1 / Void mural: no rule.
+// Lord of Lust: [brand_eus] + wings + sword. Wrath: [brand_tan] + sword + [wings].
+// Lord of Sloth: [brand_gor] + sword.
+// Docs: https://github.com/black-sliver/PopTracker/blob/master/doc/PACKS.md#locations
+[
+  {
+    "name": "Add Domain",
+    "chest_unopened_img": "images/chests/locust.png",
+    "chest_opened_img": "images/chests/locust_opened.png",
+    "children": [
+      {
+        "name": "B003",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b000_b028",
+            "x": 2618,
+            "y": 180
+          }
+        ]
+      },
+      {
+        "name": "B004",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b000_b028",
+            "x": 3304,
+            "y": 132
+          }
+        ]
+      },
+      {
+        "name": "B005",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b000_b028",
+            "x": 278,
+            "y": 766
+          }
+        ]
+      },
+      {
+        "name": "B006",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b000_b028",
+            "x": 962,
+            "y": 672
+          }
+        ]
+      },
+      {
+        "name": "B009",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b000_b028",
+            "x": 2918,
+            "y": 576
+          }
+        ]
+      },
+      {
+        "name": "B010",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b000_b028",
+            "x": 566,
+            "y": 1162
+          }
+        ]
+      },
+      {
+        "name": "B012",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b000_b028",
+            "x": 1454,
+            "y": 1258
+          }
+        ]
+      },
+      {
+        "name": "B014",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b000_b028",
+            "x": 3350,
+            "y": 1066
+          }
+        ]
+      },
+      {
+        "name": "B018",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b000_b028",
+            "x": 2378,
+            "y": 1604
+          }
+        ]
+      },
+      {
+        "name": "B024",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b000_b028",
+            "x": 3014,
+            "y": 2142
+          }
+        ]
+      },
+      {
+        "name": "B025",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b000_b028",
+            "x": 566,
+            "y": 2584
+          }
+        ]
+      },
+      {
+        "name": "B026",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b000_b028",
+            "x": 770,
+            "y": 2728
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Eus Domain",
+    "access_rules": ["[brand_eus]"],
+    "chest_unopened_img": "images/chests/locust.png",
+    "chest_opened_img": "images/chests/locust_opened.png",
+    "children": [
+      {
+        "name": "B032",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b029_b056",
+            "x": 2138,
+            "y": 230
+          }
+        ]
+      },
+      {
+        "name": "B033",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b029_b056",
+            "x": 3110,
+            "y": 278
+          }
+        ]
+      },
+      {
+        "name": "B034",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b029_b056",
+            "x": 518,
+            "y": 672
+          }
+        ]
+      },
+      {
+        "name": "B035",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b029_b056",
+            "x": 866,
+            "y": 576
+          }
+        ]
+      },
+      {
+        "name": "B036",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b029_b056",
+            "x": 1790,
+            "y": 720
+          }
+        ]
+      },
+      {
+        "name": "B037",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b029_b056",
+            "x": 2618,
+            "y": 720
+          }
+        ]
+      },
+      {
+        "name": "B040",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b029_b056",
+            "x": 1298,
+            "y": 1066
+          }
+        ]
+      },
+      {
+        "name": "B041",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b029_b056",
+            "x": 1934,
+            "y": 1114
+          }
+        ]
+      },
+      {
+        "name": "B043",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b029_b056",
+            "x": 3254,
+            "y": 1066
+          }
+        ]
+      },
+      {
+        "name": "B048",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b029_b056",
+            "x": 3206,
+            "y": 1604
+          }
+        ]
+      },
+      {
+        "name": "B050",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b029_b056",
+            "x": 818,
+            "y": 2046
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Bee Domain",
+    "access_rules": ["[brand_bee]"],
+    "chest_unopened_img": "images/chests/locust.png",
+    "chest_opened_img": "images/chests/locust_opened.png",
+    "children": [
+      {
+        "name": "B060",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b057_b084",
+            "x": 2618,
+            "y": 182
+          }
+        ]
+      },
+      {
+        "name": "B064",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b057_b084",
+            "x": 1646,
+            "y": 624
+          }
+        ]
+      },
+      {
+        "name": "B065",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b057_b084",
+            "x": 2282,
+            "y": 768
+          }
+        ]
+      },
+      {
+        "name": "B069",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b057_b084",
+            "x": 1454,
+            "y": 1162
+          }
+        ]
+      },
+      {
+        "name": "B074",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b057_b084",
+            "x": 1550,
+            "y": 1700
+          }
+        ]
+      },
+      {
+        "name": "B076",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b057_b084",
+            "x": 2870,
+            "y": 1652
+          }
+        ]
+      },
+      {
+        "name": "B077",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b057_b084",
+            "x": 134,
+            "y": 2142
+          }
+        ]
+      },
+      {
+        "name": "B078",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b057_b084",
+            "x": 770,
+            "y": 2046
+          }
+        ]
+      },
+      {
+        "name": "B080",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b057_b084",
+            "x": 2666,
+            "y": 2190
+          }
+        ]
+      },
+      {
+        "name": "B081",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b057_b084",
+            "x": 2918,
+            "y": 2094
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Mon Domain",
+    "access_rules": ["[brand_mon]"],
+    "chest_unopened_img": "images/chests/locust.png",
+    "chest_opened_img": "images/chests/locust_opened.png",
+    "children": [
+      {
+        "name": "B088",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b085_b112",
+            "x": 2666,
+            "y": 182
+          }
+        ]
+      },
+      {
+        "name": "B091",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b085_b112",
+            "x": 1250,
+            "y": 768
+          }
+        ]
+      },
+      {
+        "name": "B094",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b085_b112",
+            "x": 2918,
+            "y": 624
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Tan Domain",
+    "access_rules": ["[brand_tan]"],
+    "chest_unopened_img": "images/chests/locust.png",
+    "chest_opened_img": "images/chests/locust_opened.png",
+    "children": [
+      {
+        "name": "B115",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b113_b140",
+            "x": 1598,
+            "y": 134
+          }
+        ]
+      },
+      {
+        "name": "B116",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b113_b140",
+            "x": 2234,
+            "y": 86
+          }
+        ]
+      },
+      {
+        "name": "B118",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b113_b140",
+            "x": 86,
+            "y": 576
+          }
+        ]
+      },
+      {
+        "name": "B122",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b113_b140",
+            "x": 3062,
+            "y": 576
+          }
+        ]
+      },
+      {
+        "name": "B123",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b113_b140",
+            "x": 134,
+            "y": 1114
+          }
+        ]
+      },
+      {
+        "name": "B127",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b113_b140",
+            "x": 3254,
+            "y": 1114
+          }
+        ]
+      },
+      {
+        "name": "B133",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b113_b140",
+            "x": 566,
+            "y": 2046
+          }
+        ]
+      },
+      {
+        "name": "B135",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b113_b140",
+            "x": 1454,
+            "y": 2046
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Gor Domain",
+    "access_rules": ["[brand_gor]"],
+    "chest_unopened_img": "images/chests/locust.png",
+    "chest_opened_img": "images/chests/locust_opened.png",
+    "children": [
+      {
+        "name": "B144",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b141_b168",
+            "x": 2186,
+            "y": 182
+          }
+        ]
+      },
+      {
+        "name": "B145",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b141_b168",
+            "x": 3110,
+            "y": 278
+          }
+        ]
+      },
+      {
+        "name": "B151",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b141_b168",
+            "x": 278,
+            "y": 1066
+          }
+        ]
+      },
+      {
+        "name": "B159",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b141_b168",
+            "x": 2426,
+            "y": 1700
+          }
+        ]
+      },
+      {
+        "name": "B160 - 1",
+        "sections": [
+          {
+            "name": "Chest 1",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b141_b168",
+            "x": 3062,
+            "y": 1652
+          }
+        ]
+      },
+      {
+        "name": "B160 - 2",
+        "sections": [
+          {
+            "name": "Chest 2",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b141_b168",
+            "x": 3110,
+            "y": 1652
+          }
+        ]
+      },
+      {
+        "name": "B166",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b141_b168",
+            "x": 86,
+            "y": 2584
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Lev Domain",
+    "access_rules": ["[brand_lev]"],
+    "chest_unopened_img": "images/chests/locust.png",
+    "chest_opened_img": "images/chests/locust_opened.png",
+    "children": [
+      {
+        "name": "B171",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b169_b196",
+            "x": 1502,
+            "y": 134
+          }
+        ]
+      },
+      {
+        "name": "B173",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b169_b196",
+            "x": 2918,
+            "y": 86
+          }
+        ]
+      },
+      {
+        "name": "B176",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b169_b196",
+            "x": 1550,
+            "y": 576
+          }
+        ]
+      },
+      {
+        "name": "B177",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b169_b196",
+            "x": 2522,
+            "y": 624
+          }
+        ]
+      },
+      {
+        "name": "B178 - 1",
+        "sections": [
+          {
+            "name": "Chest 1",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b169_b196",
+            "x": 3014,
+            "y": 576
+          }
+        ]
+      },
+      {
+        "name": "B178 - 2",
+        "sections": [
+          {
+            "name": "Chest 2",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b169_b196",
+            "x": 3110,
+            "y": 576
+          }
+        ]
+      },
+      {
+        "name": "B179",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b169_b196",
+            "x": 230,
+            "y": 1066
+          }
+        ]
+      },
+      {
+        "name": "B180",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b169_b196",
+            "x": 770,
+            "y": 1066
+          }
+        ]
+      },
+      {
+        "name": "B189",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b169_b196",
+            "x": 326,
+            "y": 2190
+          }
+        ]
+      },
+      {
+        "name": "B191",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b169_b196",
+            "x": 1886,
+            "y": 2046
+          }
+        ]
+      },
+      {
+        "name": "B195 - 1",
+        "sections": [
+          {
+            "name": "Chest 1",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b169_b196",
+            "x": 1010,
+            "y": 2536
+          }
+        ]
+      },
+      {
+        "name": "B195 - 2",
+        "sections": [
+          {
+            "name": "Chest 2",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b169_b196",
+            "x": 1058,
+            "y": 2536
+          }
+        ]
+      },
+      {
+        "name": "B195 - 3",
+        "sections": [
+          {
+            "name": "Chest 3",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b169_b196",
+            "x": 1106,
+            "y": 2536
+          }
+        ]
+      },
+      {
+        "name": "B195 - 4",
+        "sections": [
+          {
+            "name": "Chest 4",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b169_b196",
+            "x": 1154,
+            "y": 2536
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Cif Domain",
+    "access_rules": ["[brand_cif]"],
+    "chest_unopened_img": "images/chests/locust.png",
+    "chest_opened_img": "images/chests/locust_opened.png",
+    "children": [
+      {
+        "name": "B200",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b197_b224",
+            "x": 2474,
+            "y": 230
+          }
+        ]
+      },
+      {
+        "name": "B209",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b197_b224",
+            "x": 1838,
+            "y": 1066
+          }
+        ]
+      },
+      {
+        "name": "B210",
+        "sections": [
+          {
+            "name": "Chest",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b197_b224",
+            "x": 2378,
+            "y": 1066
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Murals",
+    "chest_unopened_img": "images/chests/mural.png",
+    "chest_opened_img": "images/chests/mural_opened.png",
+    "children": [
+      {
+        "name": "Mural of the Void",
+        "sections": [
+          {
+            "name": "Check",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b000_b028",
+            "x": 1034,
+            "y": 84
+          }
+        ]
+      },
+      {
+        "name": "Mural of Lust",
+        "sections": [
+          {
+            "name": "Check",
+            "item_count": 1,
+            "access_rules": ["[brand_add]"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b029_b056",
+            "x": 350,
+            "y": 84
+          }
+        ]
+      },
+      {
+        "name": "Mural of Gluttony",
+        "sections": [
+          {
+            "name": "Check",
+            "item_count": 1,
+            "access_rules": ["[brand_eus]"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b057_b084",
+            "x": 350,
+            "y": 84
+          }
+        ]
+      },
+      {
+        "name": "Mural of Greed",
+        "sections": [
+          {
+            "name": "Check",
+            "item_count": 1,
+            "access_rules": ["[brand_bee]"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b085_b112",
+            "x": 350,
+            "y": 84
+          }
+        ]
+      },
+      {
+        "name": "Mural of Wrath",
+        "sections": [
+          {
+            "name": "Check",
+            "item_count": 1,
+            "access_rules": ["[brand_mon]"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b113_b140",
+            "x": 350,
+            "y": 84
+          }
+        ]
+      },
+      {
+        "name": "Mural of Sloth",
+        "sections": [
+          {
+            "name": "Check",
+            "item_count": 1,
+            "access_rules": ["[brand_tan]"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b141_b168",
+            "x": 350,
+            "y": 84
+          }
+        ]
+      },
+      {
+        "name": "Mural of Envy",
+        "sections": [
+          {
+            "name": "Check",
+            "item_count": 1,
+            "access_rules": ["[brand_gor]"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b169_b196",
+            "x": 350,
+            "y": 84
+          }
+        ]
+      },
+      {
+        "name": "Mural of Pride",
+        "sections": [
+          {
+            "name": "Check",
+            "item_count": 1,
+            "access_rules": ["[brand_lev], void_memory"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b197_b224",
+            "x": 374,
+            "y": 134
+          }
+        ]
+      },
+      {
+        "name": "Mural of Mystery",
+        "sections": [
+          {
+            "name": "Check",
+            "item_count": 1,
+            "access_rules": ["[brand_cif]"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b225_b255",
+            "x": 350,
+            "y": 84
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Lord Chests",
+    "children": [
+      {
+        "name": "Void Lord Chest 1",
+        "chest_unopened_img": "images/chests/void_memory.png",
+        "chest_opened_img": "images/chests/void_memory_opened.png",
+        "sections": [
+          {
+            "name": "Void Memory",
+            "item_count": 1,
+            "access_rules": ["brand_add"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b000_b028",
+            "x": 324,
+            "y": 3146
+          }
+        ]
+      },
+      {
+        "name": "Void Lord Chest 2",
+        "chest_unopened_img": "images/chests/void_wings.png",
+        "chest_opened_img": "images/chests/void_wings_opened.png",
+        "sections": [
+          {
+            "name": "Void Wings",
+            "item_count": 1,
+            "access_rules": ["brand_bee"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b057_b084",
+            "x": 324,
+            "y": 3146
+          }
+        ]
+      },
+      {
+        "name": "Void Lord Chest 3",
+        "chest_unopened_img": "images/chests/void_sword.png",
+        "chest_opened_img": "images/chests/void_sword_opened.png",
+        "sections": [
+          {
+            "name": "Void Sword",
+            "item_count": 1,
+            "access_rules": ["brand_lev"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b169_b196",
+            "x": 324,
+            "y": 3146
+          }
+        ]
+      },
+      {
+        "name": "Void Lord Chest 4",
+        "chest_unopened_img": "images/chests/locust.png",
+        "chest_opened_img": "images/chests/locust_opened.png",
+        "sections": [
+          {
+            "name": "Check",
+            "item_count": 1,
+            "access_rules": ["brand_cif"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b197_b224",
+            "x": 566,
+            "y": 3196
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Shortcuts",
+    "chest_unopened_img": "images/chests/mon.png",
+    "chest_opened_img": "images/chests/mon_opened.png",
+    "children": [
+      {
+        "name": "Buy Shop Item 1",
+        "chest_unopened_img": "images/chests/mon_locust_3.png",
+        "chest_opened_img": "images/chests/mon_locust_3_opened.png",
+        "sections": [
+          {
+            "name": "≥3 locusts",
+            "item_count": 1
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b000_b028",
+            "x": 3252,
+            "y": 276
+          }
+        ]
+      },
+      {
+        "name": "Buy Shop Item 2",
+        "chest_unopened_img": "images/chests/mon_locust_21.png",
+        "chest_opened_img": "images/chests/mon_locust_21_opened.png",
+        "sections": [
+          {
+            "name": "≥21 locusts",
+            "item_count": 1,
+            "access_rules": ["[brand_eus]"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b029_b056",
+            "x": 612,
+            "y": 1794
+          }
+        ]
+      },
+      {
+        "name": "Buy Shop Item 3",
+        "chest_unopened_img": "images/chests/mon_locust_49.png",
+        "chest_opened_img": "images/chests/mon_locust_49_opened.png",
+        "sections": [
+          {
+            "name": "≥49 locusts",
+            "item_count": 1,
+            "access_rules": ["[brand_mon]"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b085_b112",
+            "x": 1056,
+            "y": 324
+          }
+        ]
+      },
+      {
+        "name": "Buy Shop Item 4",
+        "chest_unopened_img": "images/chests/mon_locust_56.png",
+        "chest_opened_img": "images/chests/mon_locust_56_opened.png",
+        "sections": [
+          {
+            "name": "≥56 locusts",
+            "item_count": 1,
+            "access_rules": ["[brand_tan]"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b113_b140",
+            "x": 816,
+            "y": 1160
+          }
+        ]
+      },
+      {
+        "name": "Buy Shop Item 5",
+        "chest_unopened_img": "images/chests/mon_locust_77.png",
+        "chest_opened_img": "images/chests/mon_locust_77_opened.png",
+        "sections": [
+          {
+            "name": "≥77 locusts",
+            "item_count": 1,
+            "access_rules": ["[brand_lev]"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b169_b196",
+            "x": 1692,
+            "y": 2774
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Bosses",
+    "chest_unopened_img": "images/chests/void_sword.png",
+    "chest_opened_img": "images/chests/void_sword_opened.png",
+    "children": [
+      {
+        "name": "Slay the Lord of Wrath",
+        "sections": [
+          {
+            "name": "Check",
+            "item_count": 1,
+            "access_rules": ["[brand_tan],void_sword,[void_wings]"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b113_b140",
+            "x": 1056,
+            "y": 3242
+          }
+        ]
+      },
+      {
+        "name": "Slay the Lord of Lust",
+        "sections": [
+          {
+            "name": "Check",
+            "item_count": 1,
+            "access_rules": ["[brand_eus],void_wings,void_sword"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b029_b056",
+            "x": 960,
+            "y": 60
+          }
+        ]
+      },
+      {
+        "name": "Slay the Lord of Sloth",
+        "sections": [
+          {
+            "name": "Check",
+            "item_count": 1,
+            "access_rules": ["[brand_gor],void_sword"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b141_b168",
+            "x": 1692,
+            "y": 228
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Misc",
+    "children": [
+      {
+        "name": "Unseal the Key",
+        "chest_unopened_img": "images/chests/endless_void_rod.png",
+        "chest_opened_img": "images/chests/endless_void_rod_opened.png",
+        "sections": [
+          {
+            "name": "Check",
+            "item_count": 1,
+            "access_rules": ["interface,lust_seal,sloth_seal"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b000_b028",
+            "x": 348,
+            "y": 180
+          }
+        ]
+      },
+      {
+        "name": "Learn to Cheat",
+        "chest_unopened_img": "images/items/interface.png",
+        "chest_opened_img": "images/items/disabled/interface.png",
+        "sections": [
+          {
+            "name": "Check",
+            "item_count": 1,
+            "access_rules": ["brand_gor, void_memory"]
+          }
+        ],
+        "map_locations": [
+          {
+            "map": "b141_b168",
+            "x": 1298,
+            "y": 3388
+          }
+        ]
+      }
+    ]
+  }
+]

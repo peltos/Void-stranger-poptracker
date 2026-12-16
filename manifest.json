@@ -1,0 +1,24 @@
+{
+  "name": "Void Stranger Tracker",
+  "game_name": "Void Stranger",
+  "package_uid": "void_stranger_poptracker",
+  "package_version": "0.2.0",
+  "platform": "",
+  "author": "",
+  "min_poptracker_version": "0.25.9",
+  "target_poptracker_version": "0.36.0",
+  "variants": {
+    "standard": {
+      "display_name": "Map (Vertical)",
+      "flags": ["ap"]
+    },
+    "var_horizontal": {
+      "display_name": "Map (Horizontal)",
+      "flags": ["ap"]
+    },
+    "var_itemsonly": {
+      "display_name": "Items Only",
+      "flags": ["ap"]
+    }
+  }
+}

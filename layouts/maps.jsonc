@@ -1,0 +1,47 @@
+{
+  "domain_map_tabs": {
+    "type": "tabbed",
+    "tabs": [
+      {
+        "title": "B000-B028 (Add)",
+        "content": { "type": "map", "maps": ["b000_b028"] }
+      },
+      {
+        "title": "B029-B056 (Eus)",
+        "content": { "type": "map", "maps": ["b029_b056"] }
+      },
+      {
+        "title": "B057-B084 (Bee)",
+        "content": { "type": "map", "maps": ["b057_b084"] }
+      },
+      {
+        "title": "B085-B112 (Mon)",
+        "content": { "type": "map", "maps": ["b085_b112"] }
+      },
+      {
+        "title": "B113-B140 (Tan)",
+        "content": { "type": "map", "maps": ["b113_b140"] }
+      },
+      {
+        "title": "B141-B168 (Gor)",
+        "content": { "type": "map", "maps": ["b141_b168"] }
+      },
+      {
+        "title": "B169-B196 (Lev)",
+        "content": { "type": "map", "maps": ["b169_b196"] }
+      },
+      {
+        "title": "B197-B224 (Cif)",
+        "content": { "type": "map", "maps": ["b197_b224"] }
+      },
+      {
+        "title": "B225-B254 (Alphabet)",
+        "content": { "type": "map", "maps": ["b225_b255"] }
+      },
+      {
+        "title": "DIS",
+        "content": { "type": "map", "maps": ["dis"] }
+      }
+    ]
+  }
+}
