@@ -2,9 +2,10 @@
   "name": "Void Stranger Tracker",
   "game_name": "Void Stranger",
   "package_uid": "void_stranger_poptracker",
-  "package_version": "0.2.0",
+  "package_version": "0.2.1",
   "platform": "",
   "author": "",
+  "versions_url": "https://raw.githubusercontent.com/peltos/Void-stranger-poptracker/main/versions.json",
   "min_poptracker_version": "0.25.9",
   "target_poptracker_version": "0.36.0",
   "variants": {

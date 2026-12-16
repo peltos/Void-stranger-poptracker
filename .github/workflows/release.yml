@@ -8,14 +8,29 @@ on:
 permissions:
   contents: write
 
+env:
+  GITHUB_REPO: peltos/Void-stranger-poptracker
+  PACK: void_stranger_poptracker
+
 jobs:
   release:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Checkout tag
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
+
+      - name: Verify tag matches manifest package_version
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          VER="$(python3 -c "import json; print(json.load(open('manifest.json'))['package_version'])")"
+          if [ "v${VER}" != "${TAG}" ]; then
+            echo "Tag ${TAG} must match manifest package_version v${VER}"
+            exit 1
+          fi
+          echo "PACKAGE_VERSION=${VER}" >> "${GITHUB_ENV}"
 
       - name: Verify tag is on default branch
         run: |
@@ -30,7 +45,6 @@ jobs:
         env:
           TAG: ${{ github.ref_name }}
         run: |
-          PACK="void_stranger_poptracker"
           OUT="${PACK}-${TAG}.zip"
           STAGING="$(mktemp -d)"
           rsync -a \
@@ -40,11 +54,73 @@ jobs:
             --exclude '*.zip' \
             --exclude '.DS_Store' \
             ./ "${STAGING}/${PACK}/"
-          (cd "${STAGING}" && zip -r "${GITHUB_WORKSPACE}/${OUT}" "${PACK}")
+          (cd "${STAGING}" && zip -qr "${GITHUB_WORKSPACE}/${OUT}" "${PACK}")
+          SHA256="$(sha256sum "${OUT}" | awk '{print tolower($1)}')"
           echo "PACK_ZIP=${OUT}" >> "${GITHUB_ENV}"
+          echo "SHA256=${SHA256}" >> "${GITHUB_ENV}"
+          echo "DOWNLOAD_URL=https://github.com/${GITHUB_REPO}/releases/download/${TAG}/${OUT}" >> "${GITHUB_ENV}"
 
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v2
         with:
           files: ${{ env.PACK_ZIP }}
           generate_release_notes: true
+
+      - name: Update versions.json
+        env:
+          TAG: ${{ github.ref_name }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 <<'PY'
+          import json, os, subprocess
+
+          tag = os.environ["TAG"]
+          ver = os.environ["PACKAGE_VERSION"]
+          sha = os.environ["SHA256"]
+          url = os.environ["DOWNLOAD_URL"]
+          repo = os.environ["GITHUB_REPO"]
+
+          result = subprocess.run(
+              ["gh", "release", "view", tag, "--repo", repo, "--json", "body", "-q", ".body"],
+              capture_output=True,
+              text=True,
+              check=False,
+          )
+          body = result.stdout.strip()
+          changelog = [line.strip() for line in body.splitlines() if line.strip()] if body else [f"Release {tag}"]
+
+          with open("versions.json", encoding="utf-8") as f:
+              data = json.load(f)
+          versions = [v for v in data.get("versions", []) if v.get("package_version") != ver]
+          versions.insert(
+              0,
+              {
+                  "package_version": ver,
+                  "download_url": url,
+                  "sha256": sha,
+                  "changelog": changelog,
+              },
+          )
+          with open("versions.json", "w", encoding="utf-8") as f:
+              json.dump({"versions": versions}, f, indent=2)
+              f.write("\n")
+          PY
+
+      - name: Commit versions.json on default branch
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          BRANCH="${{ github.event.repository.default_branch }}"
+          cp versions.json /tmp/versions.json
+          git fetch origin "${BRANCH}"
+          git checkout "origin/${BRANCH}"
+          cp /tmp/versions.json versions.json
+          if git diff --quiet versions.json; then
+            echo "versions.json unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add versions.json
+          git commit -m "chore: update versions.json for ${TAG}"
+          git push origin "HEAD:${BRANCH}"
