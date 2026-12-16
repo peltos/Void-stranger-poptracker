@@ -20,20 +20,19 @@ function go_mode()
   return has("go_mode")
 end
 
--- Mon shop deposits: each Max Locust Up adds 3 capacity (AP locust_max consumable).
-local LOCUST_CAPACITY_PER_MAX_ITEM = 3
-
+-- Mon shop: locust_max is a consumable with increment 3, so AcquiredCount / ProviderCount
+-- already is total max capacity (six AP ups => 18, not 6).
 function locust_max_capacity()
-  return Tracker:ProviderCountForCode("locust_max") * LOCUST_CAPACITY_PER_MAX_ITEM
+  return Tracker:ProviderCountForCode("locust_max")
 end
 
--- PopTracker $ rule: $locust_capacity_above|21
+-- PopTracker $ rule: $locust_capacity_above|49 — capacity must reach the shop deposit (AP: >=).
 function locust_capacity_above(threshold)
   local required = tonumber(threshold)
   if not required then
     return 0
   end
-  if locust_max_capacity() > required then
+  if locust_max_capacity() >= required then
     return 1
   end
   return 0

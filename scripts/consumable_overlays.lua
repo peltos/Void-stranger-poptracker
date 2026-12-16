@@ -1,4 +1,4 @@
--- Max locust tracks total +capacity (increment 3 per AP item); show as +N.
+-- Badge shows number of Max Locust Up pickups; capacity for logic is AcquiredCount (+3 per pickup).
 
 function sync_locust_max_overlay()
   local obj = Tracker:FindObjectForCode("locust_max")
