@@ -12,19 +12,6 @@
    - **Items Only** — item grid only
 4. For autotracking: connect via **AP** to your Archipelago room.
 
-## Pack layout
-
-| Path | Purpose |
-|------|---------|
-| `manifest.json` | Pack identity + variants |
-| `items/` | Burdens, seals, brands, idols, shortcuts, consumables |
-| `locations/locations.jsonc` | AP checks + map pins |
-| `maps/maps.jsonc` + `images/maps/` | Domain room-grid maps |
-| `layouts/` | Item grid, map tabs, vertical tracker, broadcast |
-| `var_horizontal/` | Horizontal map layout override |
-| `var_itemsonly/` | Items-only layout override |
-| `scripts/` | `init.lua`, logic, AP autotracking |
-
 ## References
 
 - PopTracker packs: https://github.com/black-sliver/PopTracker/blob/master/doc/PACKS.md
