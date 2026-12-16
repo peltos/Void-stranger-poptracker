@@ -1409,7 +1409,8 @@
         "sections": [
           {
             "name": "≥3 locusts",
-            "item_count": 1
+            "item_count": 1,
+            "access_rules": ["$locust_capacity_above|3"]
           }
         ],
         "map_locations": [
@@ -1428,7 +1429,7 @@
           {
             "name": "≥21 locusts",
             "item_count": 1,
-            "access_rules": ["[brand_eus]"]
+            "access_rules": ["[brand_eus], $locust_capacity_above|21"]
           }
         ],
         "map_locations": [
@@ -1447,7 +1448,7 @@
           {
             "name": "≥49 locusts",
             "item_count": 1,
-            "access_rules": ["[brand_mon]"]
+            "access_rules": ["[brand_mon], $locust_capacity_above|49"]
           }
         ],
         "map_locations": [
@@ -1466,7 +1467,7 @@
           {
             "name": "≥56 locusts",
             "item_count": 1,
-            "access_rules": ["[brand_tan]"]
+            "access_rules": ["[brand_tan], $locust_capacity_above|56"]
           }
         ],
         "map_locations": [
@@ -1485,7 +1486,7 @@
           {
             "name": "≥77 locusts",
             "item_count": 1,
-            "access_rules": ["[brand_lev]"]
+            "access_rules": ["[brand_lev], $locust_capacity_above|77"]
           }
         ],
         "map_locations": [
