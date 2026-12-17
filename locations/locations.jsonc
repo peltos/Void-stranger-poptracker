@@ -207,7 +207,7 @@
   },
   {
     "name": "Eus Domain",
-    "access_rules": ["[brand_eus]"],
+    "access_rules": ["[brand_eus]","interface"],
     "chest_unopened_img": "images/chests/locust.png",
     "chest_opened_img": "images/chests/locust_opened.png",
     "children": [
@@ -391,7 +391,7 @@
   },
   {
     "name": "Bee Domain",
-    "access_rules": ["[brand_bee]"],
+    "access_rules": ["[brand_bee],[brand_eus]","interface"],
     "chest_unopened_img": "images/chests/locust.png",
     "chest_opened_img": "images/chests/locust_opened.png",
     "children": [
@@ -559,7 +559,7 @@
   },
   {
     "name": "Mon Domain",
-    "access_rules": ["[brand_mon]"],
+    "access_rules": ["[brand_mon],[brand_bee],[brand_eus]","interface"],
     "chest_unopened_img": "images/chests/locust.png",
     "chest_opened_img": "images/chests/locust_opened.png",
     "children": [
@@ -615,7 +615,7 @@
   },
   {
     "name": "Tan Domain",
-    "access_rules": ["[brand_tan]"],
+    "access_rules": ["[brand_tan],[brand_mon],[brand_bee],[brand_eus]","interface"],
     "chest_unopened_img": "images/chests/locust.png",
     "chest_opened_img": "images/chests/locust_opened.png",
     "children": [
@@ -751,7 +751,7 @@
   },
   {
     "name": "Gor Domain",
-    "access_rules": ["[brand_gor]"],
+    "access_rules": ["[brand_gor],[brand_tan],[brand_mon],[brand_bee],[brand_eus]","interface"],
     "chest_unopened_img": "images/chests/locust.png",
     "chest_opened_img": "images/chests/locust_opened.png",
     "children": [
@@ -871,7 +871,7 @@
   },
   {
     "name": "Lev Domain",
-    "access_rules": ["[brand_lev]"],
+    "access_rules": ["[brand_lev],[brand_gor],[brand_tan],[brand_mon],[brand_bee],[brand_eus]","interface"],
     "chest_unopened_img": "images/chests/locust.png",
     "chest_opened_img": "images/chests/locust_opened.png",
     "children": [
@@ -1103,7 +1103,7 @@
   },
   {
     "name": "Cif Domain",
-    "access_rules": ["[brand_cif]"],
+    "access_rules": ["[brand_cif],[brand_lev],[brand_gor],[brand_tan],[brand_mon],[brand_bee],[brand_eus]","interface"],
     "chest_unopened_img": "images/chests/locust.png",
     "chest_opened_img": "images/chests/locust_opened.png",
     "children": [
