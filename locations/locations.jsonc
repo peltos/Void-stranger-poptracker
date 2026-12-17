@@ -1184,7 +1184,7 @@
           {
             "name": "Check",
             "item_count": 1,
-            "access_rules": ["[brand_add]"]
+            "access_rules": ["[brand_add]","interface"]
           }
         ],
         "map_locations": [
@@ -1201,7 +1201,7 @@
           {
             "name": "Check",
             "item_count": 1,
-            "access_rules": ["[brand_eus]"]
+            "access_rules": ["[brand_eus],[brand_add]","interface"]
           }
         ],
         "map_locations": [
@@ -1218,7 +1218,7 @@
           {
             "name": "Check",
             "item_count": 1,
-            "access_rules": ["[brand_bee]"]
+            "access_rules": ["[brand_bee],[brand_eus],[brand_add]","interface"]
           }
         ],
         "map_locations": [
@@ -1235,7 +1235,7 @@
           {
             "name": "Check",
             "item_count": 1,
-            "access_rules": ["[brand_mon]"]
+            "access_rules": ["[brand_mon],[brand_bee],[brand_eus],[brand_add]","interface"]
           }
         ],
         "map_locations": [
@@ -1252,7 +1252,7 @@
           {
             "name": "Check",
             "item_count": 1,
-            "access_rules": ["[brand_tan]"]
+            "access_rules": ["[brand_tan],[brand_mon],[brand_bee],[brand_eus],[brand_add]","interface"]
           }
         ],
         "map_locations": [
@@ -1269,7 +1269,7 @@
           {
             "name": "Check",
             "item_count": 1,
-            "access_rules": ["[brand_gor]"]
+            "access_rules": ["[brand_gor],[brand_tan],[brand_mon],[brand_bee],[brand_eus],[brand_add]","interface"]
           }
         ],
         "map_locations": [
@@ -1286,7 +1286,7 @@
           {
             "name": "Check",
             "item_count": 1,
-            "access_rules": ["[brand_lev], void_memory"]
+            "access_rules": ["[brand_lev],[brand_gor],[brand_tan],[brand_mon],[brand_bee],[brand_eus],[brand_add],void_memory","interface,void_memory"]
           }
         ],
         "map_locations": [
@@ -1303,7 +1303,7 @@
           {
             "name": "Check",
             "item_count": 1,
-            "access_rules": ["[brand_cif]"]
+            "access_rules": ["[brand_cif],[brand_lev],[brand_gor],[brand_tan],[brand_mon],[brand_bee],[brand_eus],[brand_add]","interface"]
           }
         ],
         "map_locations": [
