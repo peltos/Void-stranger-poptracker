@@ -1,6 +1,14 @@
 {
   "versions": [
     {
+      "package_version": "0.2.4",
+      "download_url": "https://github.com/peltos/Void-stranger-poptracker/releases/download/v0.2.4/void_stranger_poptracker-v0.2.4.zip",
+      "sha256": "01bd382536538ec94e046be49a7c0862e8e89ef8f47f769a9bc7dd9d430617bc",
+      "changelog": [
+        "**Full Changelog**: https://github.com/peltos/Void-stranger-poptracker/compare/v0.2.3...v0.2.4"
+      ]
+    },
+    {
       "package_version": "0.2.3",
       "download_url": "https://github.com/peltos/Void-stranger-poptracker/releases/download/v0.2.3/void_stranger_poptracker-v0.2.3.zip",
       "sha256": "37622eb5931264fe80762aecd1d089eeb60af079ef4109d176c988095f32b824",
