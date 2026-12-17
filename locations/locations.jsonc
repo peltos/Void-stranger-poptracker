@@ -1510,7 +1510,7 @@
           {
             "name": "Check",
             "item_count": 1,
-            "access_rules": ["[brand_tan],void_sword,[void_wings]"]
+            "access_rules": ["brand_tan,void_sword,[void_wings]"]
           }
         ],
         "map_locations": [
