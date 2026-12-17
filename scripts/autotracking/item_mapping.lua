@@ -30,5 +30,3 @@ ITEM_MAPPING = {
   [12345030] = { {"greed_coin", "consumable"} }, -- Greed Coin
   [12345031] = { {"void_fruit", "toggle"} }, -- Void Fruit
 }
--- x = 12 + col * 684
--- y = 12 + row * 490
